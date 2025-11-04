@@ -100,7 +100,7 @@ async function pokemonsearch() {
     pokearea.innerHTML = "Pokemon Name Invalid, check spelling or existence"
   }
 }
-
+// Weather APi
 async function getWeather() {
 fetch("https://api.open-meteo.com/v1/forecast?latitude=32.7668&longitude=-96.5992&hourly=temperature_2m,precipitation_probability&forecast_days=1&wind_speed_unit=mph&temperature_unit=fahrenheit")
 .then((response) => {
@@ -114,7 +114,7 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=32.7668&longitude=-96.599
   showtemparea.innerHTML = `${currenttemp} Degrees in Mesquite Texas at ${temptime}`
 })
 };
-
+// random MOMA art pic API
 async function momaPic() {
     const min = 12000
     const max = 12999
@@ -134,7 +134,7 @@ async function momaPic() {
     artpicarea.appendChild(img)
   })
 };
-
+// superhero API (labeled coffee)
 async function coffeePic() {
   const min = 1
   const max = 731
@@ -152,7 +152,7 @@ async function coffeePic() {
     heropicarea.innerHTML = `${realname} AKA ${name},  ${pub}`
   }
 )};
-
+// nbaroster API
 async function nbaRoster() {
     const min = 1
     const max = 50
