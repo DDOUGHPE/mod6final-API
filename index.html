@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Dashboard Project</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1 class="main-title">ALEXANDERS API SHOWCASE</h1>
+  <div class="grid-container">
+    <section class="grid-item" id="cat-api">
+      <h2>Generate A Cat Picture</h2>
+      <button onclick="getCatPicture()">SEE A CAT</button>
+      <div class="output" id="cat-output"></div>
+    </section>
+
+    <section class="grid-item" id="dog-api">
+      <h2>Generate a Dog Picture</h2>
+      <button onclick="getdogPicture()">SEE A DOG</button>
+      <div class="output" id="dog-output"></div>
+    </section>
+
+    <section class="grid-item" id="book-api">
+      <h2>SEARCH A AUTHOR</h2>
+      <p>GET THEIR TOP RATED WORK</p>
+      <input type="text" id="bookvalue" class="searchbar"></input>
+      <button onclick="bookSearch()">></button>
+      <div class="output" id="book-output">
+      </div>
+    </section>
+
+    <section class="grid-item" id="pokemon-api">
+      <h2>Pokemon Search</h2>
+      <P>Search a Pokemon by name & see their sprite</P>
+      <input type="text" class="searchbar" id="pokemonsearch">
+      <button onclick="pokemonsearch()">></button>
+      <div class="output" id="poke-output">
+       <img src="" id="pokesprite" alt=""> 
+      </div>
+    </section>
+
+    <section class="grid-item" id="weather-api">
+      <h2>Get the Weather</h2>
+      <p>Mesquite Texas 75149</p>
+      <button onclick="getWeather()">Get the Weather</button>
+      <div class="output" id="weather-output"></div>
+    </section>
+
+    <section class="grid-item" id="phonespecs-api">
+      <h2>Generate a Random MOMA Art Picture</h2>
+      <p>Some images unavailable</p>
+      <button onclick="momaPic()">SHOW</button>
+      <div class="output" id="phonespecs-output">
+      <img src="" alt="" id="artpic">
+      </div>
+    </section>
+
+    <section class="grid-item" id="coffee-api">
+      <h2>Generate a Superhero or Villain</h2>
+      <p>Real Name, Alias, & Publisher Origin</p>
+      <button onclick="coffeePic()">Show</button>
+      <div class="output" id="coffee-output">
+        <ul id="cata"></ul>
+      </div>
+    </section>
+
+    <section class="grid-item" id="public-api">
+      <h2>Generate Random NBA/NBA AFFILIATE TEAM</h2>
+      <p>Along with Conference & Division</p>
+      <button onclick="nbaRoster()">SHOW</button>
+      <div class="output" id="nbaapi-output">
+        <img src="" alt="" id="nbalogo">
+      </div>
+    </section>
+  </div>
+  <script src="functions.js"></script>
+</body>
+</html>
